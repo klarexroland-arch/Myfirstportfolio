@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Project 1 Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Container setup */
+        .project-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+        }
+
+        /* Title spacing */
+        .portfolio-title {
+            margin-bottom: 40px;
+            font-size: 28px;
+            text-align: center;
+        }
+
+        /* 2x2 grid for images */
+        .project-images-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            justify-items: center;
+        }
+
+        /* Images display full without cutting */
+        .project-images-grid img {
+            width: 250px;
+            height: auto;
+            object-fit: contain; /* prevents cropping */
+            border-radius: 8px;
+        }
+
+        /* Video styling */
+        video {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 8px;
+        }
+
+        /* Back button styling */
+        button {
+            padding: 10px 20px;
+            border-radius: 6px;
+            border: none;
+            background: #ff6f61;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="content">
+    <!-- Project Title -->
+    <div class="portfolio-title">1st Quarter Project</div>
+
+    <!-- Images + Video -->
+    <div class="project-container">
+        <div class="project-images-grid">
+            <img src="Sceralk image.jpg" alt="Image 1">
+            <img src="Sceralk image.jpg" alt="Image 2">
+            <img src="Sceralk image.jpg" alt="Image 3">
+            <img src="Sceralk image.jpg" alt="Image 4">
+        </div>
+
+        <video controls>
+            <source src="Flamewall.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <!-- Back button -->
+        <button onclick="location.href='page3.html'">Back to Skills</button>
+    </div>
+</div>
+
+</body>
+</html>
